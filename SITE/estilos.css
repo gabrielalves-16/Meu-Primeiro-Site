@@ -1,0 +1,175 @@
+    :root {
+      --cor-principal: #e5243b; /* Rosa-magenta da ODS 10 */
+      --cor-secundaria: #a50f2e; /* Tom mais escuro para contraste */
+      --cor-fundo: #f9eaea; /* Fundo suave rosado */
+      --cor-texto: #333333;
+      --fonte-principal: "Georgia", serif;
+      --fonte-secundaria: "Arial", sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--fonte-principal);
+      background-color: var(--cor-fundo);
+      color: var(--cor-texto);
+      line-height: 1.8;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background-color: var(--cor-secundaria);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 3rem;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav h1 {
+      font-size: 1.6rem;
+      color: var(--cor-principal);
+      font-family: var(--fonte-principal);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+      font-family: var(--fonte-secundaria);
+    }
+
+    nav ul li a:hover {
+      color: var(--cor-principal);
+    }
+
+    header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 90vh;
+      background: linear-gradient(rgba(128, 16, 50, 0.7), rgba(94, 11, 59, 0.7)), url("img/desigualdade2.jpg") center/cover no-repeat;
+      color: #fff;
+      padding: 1rem;
+    }
+
+    header div {
+      max-width: 700px;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    header button {
+      padding: 0.8rem 2rem;
+      font-size: 1rem;
+      color: #fff;
+      background-color: var(--cor-principal);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    header button:hover {
+      background-color: var(--cor-secundaria);
+      color: #fff;
+      border: 1px solid #fff;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 6rem auto 2rem auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #ccc;
+    }
+
+    section h2 {
+      color: var(--cor-principal);
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      font-family: var(--fonte-principal);
+    }
+
+    section h3 {
+      color: var(--cor-secundaria);
+      margin-top: 1rem;
+      font-family: var(--fonte-secundaria);
+    }
+
+    section p {
+      margin-bottom: 1.5rem;
+      text-align: justify;
+      font-size: 1rem;
+    }
+
+    section ul {
+      margin-left: 1.5rem;
+      list-style-type: disc;
+    }
+
+    section ul li {
+      margin-bottom: 0.8rem;
+    }
+
+    section img {
+      display: block;
+      margin: 1rem auto;
+      width: 70px;
+      height: 70px;
+    }
+
+    footer {
+      background-color: var(--cor-secundaria);
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem 2rem;
+      font-size: 0.9rem;
+      font-family: var(--fonte-secundaria);
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 0.8rem;
+        margin-top: 0.5rem;
+      }
+
+      header {
+        height: 80vh;
+        padding: 1rem;
+      }
+
+      main {
+        padding: 0 1rem;
+      }
+    }
